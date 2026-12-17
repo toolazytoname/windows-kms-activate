@@ -14,13 +14,11 @@ Windows 批量通道（Volume/KMSCLIENT）自带各版本的公开 GVLK 密钥�
 1. 以**管理员身份**打开 PowerShell（右键开始菜单 → "终端(管理员)"）。
 2. 执行：
 
-   ```powershell
-   irm https://raw.githubusercontent.com/toolazytoname/windows-kms-activate/main/activate.ps1 | iex
-   ```
-
-   或者下载本仓库后运行：
+   下载本仓库（或单个脚本）后运行：
 
    ```powershell
+   git clone https://github.com/toolazytoname/windows-kms-activate.git
+   cd windows-kms-activate
    powershell -NoProfile -ExecutionPolicy Bypass -File .\activate.ps1
    ```
 
